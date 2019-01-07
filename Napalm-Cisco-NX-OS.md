@@ -1,6 +1,4 @@
 
-## Napalm Cisco NX-OS
-
 > 1. Create Python's virtualenv 
 
 ```bash
