@@ -1,0 +1,1 @@
+https://academy.gns3.com/courses
